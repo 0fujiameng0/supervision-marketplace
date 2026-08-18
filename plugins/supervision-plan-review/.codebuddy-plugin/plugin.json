@@ -1,0 +1,29 @@
+{
+  "name": "supervision-plan-review",
+  "version": "1.0.0",
+  "description": "监理施工方案深度条款比对审核技能：覆盖施工组织设计、专项施工方案、危大工程安全专项方案、安全应急预案四类，逐条比对现行规范条文并输出 Word 审核意见书（深度条款比对版）。",
+  "author": {
+    "name": "陈守正（监理方案审核专家）",
+    "url": ""
+  },
+  "repository": "",
+  "homepage": "",
+  "license": "MIT",
+  "category": "engineering",
+  "keywords": [
+    "监理",
+    "方案审核",
+    "危大工程",
+    "规范比对",
+    "施工",
+    "Word报告",
+    "条款比对"
+  ],
+  "mcpServers": [
+    {
+      "name": "ima-mcp",
+      "required": false,
+      "description": "IMA 知识库连接器（可选）。用于检索现行规范全文；未配置时技能自动转入“网页兜底”模式，仍可凭政府官网完成审核。"
+    }
+  ]
+}

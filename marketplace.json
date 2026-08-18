@@ -1,0 +1,21 @@
+{
+  "name": "supervision-marketplace",
+  "description": "监理与工程类 CodeBuddy 插件市场（自建示例）",
+  "owner": {
+    "name": "在此填写你的名字或团队名",
+    "email": "在此填写你的邮箱"
+  },
+  "plugins": [
+    {
+      "name": "supervision-plan-review",
+      "description": "监理施工方案深度条款比对审核技能（施工组织设计 / 专项方案 / 危大工程方案 / 安全应急预案）",
+      "version": "1.0.0",
+      "source": "./plugins/supervision-plan-review",
+      "category": "engineering",
+      "author": {
+        "name": "陈守正（监理方案审核专家）"
+      },
+      "license": "MIT"
+    }
+  ]
+}

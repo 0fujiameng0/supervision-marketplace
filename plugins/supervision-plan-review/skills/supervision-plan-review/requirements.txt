@@ -1,0 +1,2 @@
+python-docx>=1.0
+pdfplumber>=3.0
